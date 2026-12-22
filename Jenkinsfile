@@ -1,6 +1,6 @@
 pipeline {
   agent any
-  options { disableConcurrentBuilds(); timestamps() }
+  options { disableConcurrentBuilds() }
   triggers { githubPush() }
   stages {
     stage('Checkout') { steps { checkout scm } }
